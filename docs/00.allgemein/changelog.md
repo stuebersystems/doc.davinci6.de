@@ -14,6 +14,12 @@ CHANGE|  Änderung des Ablaufs, Verarbeitung oder Bedienung
 
 ---
 
+## DaVinci Version 6.5.112 (15.12.2026)
+
+### Allgemein
+
+* FIX: Fehler beim Export nach Enbrea (Zusatzunterricht) behoben.
+
 ## DaVinci Version 6.5.111 (23.11.2026)
 
 ### Stundenplan
